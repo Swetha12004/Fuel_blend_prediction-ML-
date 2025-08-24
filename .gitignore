@@ -1,4 +1,4 @@
-# python
+# Python
 __pycache__/
 *.pyc
 *.pyo
@@ -6,7 +6,7 @@ __pycache__/
 *.db
 *.sqlite3
 
-# env
+# Virtual environments
 .venv/
 env/
 myenv/
@@ -16,11 +16,23 @@ myenv/
 .vscode/
 .idea/
 
-# compiled
+# Compiled extensions
 *.so
 
-# logs
+# Logs
 *.log
 
-# migrations cache
+# Migrations cache
 migrations/__pycache__/
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Machine learning models
+*.pkl
+*.h5
+*.joblib
+
+# Flask static uploads (if any)
+instance/
+
