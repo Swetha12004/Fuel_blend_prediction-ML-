@@ -1,0 +1,26 @@
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+
+# env
+.venv/
+env/
+myenv/
+*.env
+
+# IDE
+.vscode/
+.idea/
+
+# compiled
+*.so
+
+# logs
+*.log
+
+# migrations cache
+migrations/__pycache__/
