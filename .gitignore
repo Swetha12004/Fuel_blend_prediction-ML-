@@ -36,3 +36,4 @@ migrations/__pycache__/
 # Flask static uploads (if any)
 instance/
 
+*.pkl
