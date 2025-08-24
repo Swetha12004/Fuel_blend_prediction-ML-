@@ -1,0 +1,106 @@
+body {
+    background: linear-gradient(120deg, #2980b9, #6dd5fa, #ffffff);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    max-width: 1100px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(44, 62, 80, 0.18);
+    padding: 40px 32px;
+}
+h1 {
+    text-align: center;
+    color: #2980b9;
+    margin-bottom: 32px;
+}
+.upload-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 28px;
+}
+.custom-file-upload {
+    display: inline-block;
+    padding: 8px 18px;
+    cursor: pointer;
+    background: #2980b9;
+    color: #fff;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: background 0.2s;
+}
+.custom-file-upload:hover {
+    background: #2573a6;
+}
+#file-upload {
+    display: none;
+}
+.upload-btn {
+    padding: 8px 18px;
+    background: #6dd5fa;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.upload-btn:hover {
+    background: #2980b9;
+}
+#upload-status {
+    text-align: center;
+    margin-bottom: 18px;
+    color: #2980b9;
+    font-weight: 500;
+    font-size: 17px;
+}
+#table-container {
+    margin-top: 32px;
+    overflow-x: auto;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+    font-size: 16px;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(44, 62, 80, 0.08);
+}
+th, td {
+    padding: 14px 10px;
+    border-bottom: 1px solid #e3e3e3;
+    text-align: right;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+th {
+    background: #2980b9;
+    color: #fff;
+    font-weight: 600;
+    text-align: center;
+    letter-spacing: 1px;
+}
+tr:nth-child(even) {
+    background: #f7fafd;
+}
+tr:hover {
+    background: #eaf6fb;
+}
+@media (max-width: 900px) {
+    .container {
+        padding: 20px 8px;
+    }
+    table, th, td {
+        font-size: 13px;
+    }
+}

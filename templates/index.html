@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fuel Blend Predictions Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Fuel Blend Predictions</h1>
+        <form id="upload-form" enctype="multipart/form-data" class="upload-form">
+            <label for="file-upload" class="custom-file-upload">
+                <i class="fa fa-cloud-upload-alt"></i> Choose CSV File
+            </label>
+            <input id="file-upload" type="file" name="file" accept=".csv" required/>
+            <button type="submit" class="upload-btn"><i class="fa fa-play"></i> Upload & Predict</button>
+        </form>
+        <div id="upload-status"></div>
+        <div id="table-container" style="display:none;">
+            <table id="pred-table">
+                <thead>
+                    <tr id="table-header"></tr>
+                </thead>
+                <tbody id="table-body"></tbody>
+            </table>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
